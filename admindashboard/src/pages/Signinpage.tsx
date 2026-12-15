@@ -3,15 +3,10 @@ import { useAppDispatch, useAppSelector } from "../store/hooks"
 import { login } from "../store/authslice"
 import { Status } from "../types/status"
 import { useNavigate } from "react-router-dom"
-import Productform from "../components/Forms/Productform"
 
 interface UserDataType
 {
     email:string,
-    password:string
-}
-interface password
-{
     password:string
 }
 

@@ -6,7 +6,6 @@ import { useEffect, useState, type ChangeEvent } from "react"
 import { useAppDispatch, useAppSelector } from "../store/hooks"
 import { useParams } from "react-router-dom"
 import { changeorderstatus, getorderdetails } from "../store/dataslice"
-import { io } from "socket.io-client"
 import { socket } from "../App"
 
 // import { useAppDispatch, useAppSelector } from "../store/hooks"

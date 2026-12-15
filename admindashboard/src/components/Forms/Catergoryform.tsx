@@ -7,7 +7,6 @@ import { useNavigate } from "react-router-dom"
 const Catergoryform = () => {    
     const dispatch=useAppDispatch()
     const selector=useAppSelector((state)=>state.datas.catergorydetails)
-    const {status}=useAppSelector((state)=>state.datas)
     const navigate=useNavigate()
     console.log(selector)
     const [catergorydata, setCatergoryData] = useState<addCatergorytype>({
