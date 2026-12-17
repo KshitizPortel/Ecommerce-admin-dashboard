@@ -26,3 +26,5 @@ dist-ssr
 #text files:
 text.txt
 
+# docker file:
+Dockerfile
